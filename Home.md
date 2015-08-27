@@ -35,10 +35,11 @@ If you smelting the Cooked Fish, you get the **Fish Oil**:
 ![Iron Tank 2](https://github.com/pesets/extendedtanks/raw/master/pic/pic08.jpg)
 
 **Gold Tank** has capacity 128 buckets. It crafted from 8 **Iron Tanks** + Block of Gold or from **Diamond Tank**:
+
 ![Gold Tank 1](https://github.com/pesets/extendedtanks/raw/master/pic/pic09.jpg)
 ![Gold Tank 2](https://github.com/pesets/extendedtanks/raw/master/pic/pic10.jpg)
 
-**Gold Tank** has capacity 1024 buckets. It crafted from 8 **Gold Tanks** + Block of Diamond:
+**Diamond Tank** has capacity 1024 buckets. It crafted from 8 **Gold Tanks** + Block of Diamond:
 
 ![Diamond Tank](https://github.com/pesets/extendedtanks/raw/master/pic/pic11.jpg)
 
